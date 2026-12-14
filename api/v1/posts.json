@@ -1,6 +1,6 @@
 {
   "site": "https://www.aethersdr.com/blog",
-  "count": 31,
+  "count": 32,
   "note": "Posts are routed client-side; the canonical URL of a post is the blog page plus its slug fragment.",
   "posts": [
     {
@@ -12,6 +12,16 @@
       "readingTime": "8 min read",
       "image": "https://www.aethersdr.com/assets/img/first-contribution-card.svg",
       "pinned": true
+    },
+    {
+      "slug": "release-26-12-3",
+      "title": "v26.12.3: Advanced DSP comes to the VFO",
+      "url": "https://www.aethersdr.com/blog#release-26-12-3",
+      "published": "2026-12-13",
+      "summary": "Your FlexRadio's own noise reduction and notch parameters in one window, an RTTY tuning indicator in the VFO flag, the Hermes-Lite 2's own voice stages, and TCI over a CTR2's USB cable.",
+      "readingTime": "5 min read",
+      "image": "https://www.aethersdr.com/assets/img/release-26-12-3-card.svg",
+      "pinned": false
     },
     {
       "slug": "release-26-11-4",

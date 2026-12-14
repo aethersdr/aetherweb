@@ -135,6 +135,24 @@
             </div>
           </a>
 
+          <a class="blog-card" href="#release-26-12-3">
+            <div class="blog-card-media">
+              <img width="640" height="560" src="assets/img/release-26-12-3-card.svg" alt="v26.12.3 release art — advanced dsp, drawn as an AetherSDR spectrum panel" />
+            </div>
+            <div class="blog-card-body">
+              <span class="blog-meta">
+                <time datetime="2026-12-13">December 13, 2026</time>
+                <span class="sep" aria-hidden="true">·</span>
+                <span>5 min read</span>
+              </span>
+              <h3>v26.12.3: Advanced DSP comes to the VFO</h3>
+              <p>Your FlexRadio's own noise reduction and notch parameters in one window, an RTTY tuning indicator in the VFO flag, the Hermes-Lite 2's own voice stages, and TCI over a CTR2's USB cable.</p>
+              <span class="blog-more">Read post
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m0 0-5-5m5 5-5 5"/></svg>
+              </span>
+            </div>
+          </a>
+
           <a class="blog-card" href="#release-26-11-4">
             <div class="blog-card-media">
               <img width="640" height="560" src="assets/img/release-26-11-4-card.svg" alt="v26.11.4 release art — puresignal, drawn as an AetherSDR spectrum panel" />
@@ -818,6 +836,59 @@
             pick an issue, and open the pull request. If you get stuck at any point,
             <a href="https://github.com/aethersdr/AetherSDR/discussions" target="_blank" rel="noopener">start a discussion</a> —
             asking early is not an imposition here, it's the tradition. 73.</p>
+        </div>
+
+        <a class="blog-back blog-back-end" href="#" data-blog-back>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m0 0 5-5m-5 5 5 5"/></svg>
+          Back to blog
+        </a>
+      </div>
+    </article>
+
+    <article class="blog-post" data-post="release-26-12-3" tabindex="-1" aria-labelledby="h-release-26-12-3" hidden>
+      <div class="wrap blog-post-wrap">
+        <a class="blog-back" href="#" data-blog-back>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m0 0 5-5m-5 5 5 5"/></svg>
+          Back to blog
+        </a>
+
+        <figure class="blog-hero">
+          <img width="1200" height="630" src="assets/img/release-26-12-3-hero.svg" alt="v26.12.3 release art — advanced dsp, drawn as an AetherSDR spectrum panel" />
+        </figure>
+
+        <span class="blog-meta">
+          <time datetime="2026-12-13">December 13, 2026</time>
+          <span class="sep" aria-hidden="true">·</span>
+          <span>5 min read</span>
+        </span>
+        <h1 id="h-release-26-12-3">v26.12.3: Advanced DSP comes to the VFO</h1>
+
+        <div class="blog-body">
+          <p class="lede">Forty-nine merged changes. The one most operators will reach for first sits behind a new button in the VFO's DSP tab: <strong>Advanced DSP…</strong>, a window onto the noise reduction and notch parameters your FlexRadio has had all along.</p>
+
+          <h2>The radio's own DSP, in one window</h2>
+
+          <p>FlexRadio firmware 4.3.16 exposes seventeen parameters behind its noise reduction and notch filters, across NR, NRL, NRF, ANF, ANFL and ANFT: delays, windows, gains and leaks that AetherSDR didn't show before. <strong>Advanced DSP…</strong> opens a window for the selected slice with a tab per function. Each row shows what the radio reports next to your edit, and <strong>Apply</strong> sends only that row, so you can try one value without committing the rest. <strong>Discard</strong> drops the tab's edits, and <strong>Reset NR</strong> asks the radio to restore NR alone.</p>
+
+          <p>The radio stays the authority. A value changes on screen only when the radio reports it, and if the radio's value changes while you're editing, your unsent edit for that field is dropped rather than sent over it. It needs firmware 4.3.16 or later, a receive mode the parameters apply to, and the Advanced Noise Mitigation entitlement. On a radio without them the button stays visible and says why it's unavailable. So far it has been checked receive-only on one FLEX-6700, so tell us what you find on yours.</p>
+
+          <h2>RTTY, tuned by eye</h2>
+
+          <p>Last week's CW tuning indicator now works in RTTY. The bar in the VFO flag splits into two scales, one per tone: the lower RF tone on the left and the upper on the right, the way they sit on the panadapter. Each block turns green within 20 Hz of its line and amber off it, and the hover text says how far off each tone is and which way. That includes the case where only one tone is off because the station's shift isn't the slice's Shift. On a very weak station it reads rarely rather than wrongly. In CW, the false "centered" readings on noise just after a retune in a 50 Hz filter are down from 26 in 5,000 to one.</p>
+
+          <h2>The Hermes-Lite 2 gets its own voice stages</h2>
+
+          <p>Until now, everything that shaped an HL2's voice happened in AetherTX before the audio reached the radio's modulator. Now WDSP's own phase rotator, EQ, leveler, CFC and compressor can run in the HL2's modulator too, set per radio from a new TX proc applet with a gauge for each. They are all off by default, and an HL2 that updates transmits exactly what it did before. Each function has one owner: if AetherTX is running its compressor, the radio's stays out of the way for audio from the strip, so nothing is processed twice. TCI and DAX voice get the radio's stages, and digital modes and CW bypass them.</p>
+
+          <p>One change is not optional, and you'll want to know about it before your first over. The HL2's MIC slider now works like a Flex's PC mic gain: 0 to 100 %, an attenuator that never adds gain, and no longer applied to TCI or DAX audio. <strong>If you relied on the upper half of the old slider for a quiet microphone, you'll transmit lower after the update</strong> until you raise the mic's input level in your operating system. PROC's NOR, DX and DX+ now set the compressor when you choose them. And on the HL2, SPLIT now opens a second receiver for transmit.</p>
+
+          <h2>Also in this release</h2>
+
+          <p>A CTR2 whose firmware supports it can carry TCI over its USB cable. AetherSDR attaches the link to its own TCI server as one more client, so a USB controller works with whichever radio AetherSDR is connected to. Orbit and the automation CLI can now list, create, edit and delete memory channels and Net Scheduler reminders, each edit checked against the entry's current revision. On networked Icoms, CW text (CWK) is offered on the IC-7610, IC-7760, IC-7850/7851, IC-9700, IC-7300 and IC-905 profiles, though none has been keyed on the air with it yet.</p>
+
+          <p>TCI's <code>cw_msg</code> follows the TCI 2.1 spec, so a logger's callsign correction no longer keys the radio on every keystroke. A TCI key-up sent while the previous over is still unkeying now gets the over it asked for or an explicit refusal, never a late transmission. The KPA500 no longer turns itself back on after you press its power button, and AetherSDR no longer reads your keychain at startup for features you haven't set up.</p>
+
+          <p>49 merged changes from 14 contributors, plus one Dependabot update — including two first-time contributors this cycle. Full release notes and the complete commit list: <a href="https://github.com/aethersdr/AetherSDR/releases/tag/v26.12.3">v26.12.3 on GitHub</a>.</p>
         </div>
 
         <a class="blog-back blog-back-end" href="#" data-blog-back>

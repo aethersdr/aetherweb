@@ -1024,6 +1024,162 @@ Signatures, symbols and the Store upload move to updates.aethersdr.com.
 
 #7356
 
+v26.12.1 Released, 29 Nov 2026 AetherFT8 adds receive-only FT8 spotting
+
+Radios2 entries
+
+**AetherFT8 on the radio**
+
+An experimental receive-only FT8 decoder on a FlexRadio, feeding SpotHub and the panadapter.
+
+#7327
+
+**IC-705 Supported, IC-7110 begins**
+
+The IC-705 is fully supported; the IC-7110 starts as experimental receive-only.
+
+#7600, #7507
+
+Station Control1 entry
+
+**Station antenna switches**
+
+RX ANT and TX ANT menus select ports on external switches, starting with the microHAM Trio.
+
+#7416, #7239
+
+Interface1 entry
+
+**Lock view**
+
+Hold a panadapter's range while tuning; Link Rates and per-pan spot markers.
+
+#7359, #7539, #7535
+
+Core & Platform2 entries
+
+**Receive-only remote engines**
+
+A desktop pairs with a remote aetherd engine for tuning and receive controls.
+
+#7339, #7340, #7341, #7369
+
+**Orbit**
+
+The MCP automation bridge is now Orbit, with a badge while an agent is connected.
+
+#7509
+
+v26.12.2 Released, 6 Dec 2026 A CW zero-beat indicator in the VFO flag
+
+Radios2 entries
+
+**Receive-only Icom transverters**
+
+Single-receiver networked Icoms tune transverters in RF frequencies.
+
+#7373
+
+**Dual-receiver Icom antennas and filters**
+
+MAIN and SUB select their own ports; FIL recalls widths saved on the radio.
+
+#7630, #7629, #7696
+
+Station Control1 entry
+
+**Amplifier controls**
+
+KPA500 Operate and Standby from the main panel; RF-KIT tuner state and faults.
+
+#7615, #7678
+
+Interface2 entries
+
+**CW zero-beat indicator**
+
+The active VFO flag shows which way to tune a CW signal.
+
+#7734
+
+**Cross-needle ranging**
+
+The Power & SWR meter picks its range from measured power.
+
+#7614
+
+Core & Platform1 entry
+
+**CAT server limits**
+
+Bounded clients, command data and unread replies.
+
+#7718
+
+v26.12.3 Released, 13 Dec 2026 Advanced DSP for FlexRadio
+
+Radios3 entries
+
+**Advanced DSP for FlexRadio**
+
+The radio's own NR, NRL, NRF, ANF, ANFL and ANFT parameters in one window.
+
+#6617
+
+**Hermes-Lite 2 voice stages**
+
+WDSP's voice stages in the modulator, off by default; a MIC slider that works as PC mic gain.
+
+#7747, #7757
+
+**Icom CW text**
+
+CWK on the IC-7610, IC-7760, IC-7850/7851, IC-9700, IC-7300 and IC-905 profiles.
+
+#7700
+
+Station Control2 entries
+
+**TCI over the CTR2's USB cable**
+
+A USB controller reaches whichever radio AetherSDR is connected to.
+
+#7724
+
+**TCI keying**
+
+cw\_msg follows TCI 2.1; a key-up during unkey is held or refused, never late.
+
+#7682, #7812, #7832
+
+Interface2 entries
+
+**RTTY tuning indicator**
+
+Two markers in the VFO flag, one per tone.
+
+#7762
+
+**Waterfall pinch zoom**
+
+Anchored under the pointer or the fingers' midpoint.
+
+#7836
+
+Core & Platform2 entries
+
+**Memories and net reminders through Orbit**
+
+List, create, edit and delete, each edit checked against its revision.
+
+#7693, #7692
+
+**Shared test objects**
+
+40 widely shared app sources compile once for the tests.
+
+#7846
+
 Scroll sideways for earlier releases — the full history is in the changelog.
 
 Expand all deliverables

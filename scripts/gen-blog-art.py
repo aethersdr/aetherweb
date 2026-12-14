@@ -499,6 +499,12 @@ def build_play_card(path):
 # becoming interchangeable. Glyphs are drawn around 0,0 in a ~200px box.
 
 GLYPHS = {
+    "sliders": '<path d="M-60-74V74M0-74V74M60-74V74" stroke="currentColor" stroke-width="2.4" '
+               'stroke-linecap="round" opacity=".45"/>'
+               '<rect x="-76" y="14" width="32" height="18" rx="5" fill="currentColor"/>'
+               '<rect x="-16" y="-46" width="32" height="18" rx="5" fill="currentColor"/>'
+               '<rect x="44" y="-8" width="32" height="18" rx="5" fill="currentColor"/>'
+               '<path d="M-84-86h168M-84 86h168" stroke="currentColor" stroke-width="2" opacity=".28"/>',
     # Concentric rings closing on a point — a version that finally means something.
     "milestone": '<circle r="76" fill="none" stroke="currentColor" stroke-width="2" opacity=".28"/>'
                  '<circle r="54" fill="none" stroke="currentColor" stroke-width="2.4" opacity=".5"/>'
@@ -780,6 +786,7 @@ def build_note(root, slug, headline, kicker, motif, aria_hero, aria_card, force=
 
 
 RELEASES = [
+    ("release-26-12-3", "v26.12.3", "Advanced DSP", "sliders"),
     ("release-26-11-4", "v26.11.4", "PureSignal", "meter"),
     ("release-26-11-3", "v26.11.3", "Locations and operators", "globe"),
     ("release-26-11-2", "v26.11.2", "Fixes and polish", "meter"),
