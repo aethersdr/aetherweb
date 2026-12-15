@@ -40,15 +40,16 @@ def main():
 
     # Inline JS as a real <script> before the asset pass — data-URI-ing a
     # script src would break execution in the single-file bundle.
-    with open(os.path.join(ROOT, "assets/js/downloads.js"), encoding="utf-8") as f:
-        js = f.read()
-    # Function replacement: a plain-string repl would interpret backslashes
-    # in the JS (e.g. regex \d) as re escape sequences and crash.
-    html = re.sub(
-        r'<script src="assets/js/downloads\.js[^"]*"[^>]*></script>',
-        lambda _m: f"<script>\n{js}\n</script>",
-        html,
-    )
+    for js_name in ("hero.js", "downloads.js"):
+        with open(os.path.join(ROOT, "assets/js", js_name), encoding="utf-8") as f:
+            js = f.read()
+        # Function replacement: a plain-string repl would interpret backslashes
+        # in the JS (e.g. regex \d) as re escape sequences and crash.
+        html = re.sub(
+            rf'<script src="assets/js/{re.escape(js_name)}[^"]*"[^>]*></script>',
+            lambda _m, body=js: f"<script>\n{body}\n</script>",
+            html,
+        )
 
     # Drop the WebMCP tools from the bundle. They're relative-URL calls into
     # /api/v1 and the live release feed — meaningless in a one-file preview,

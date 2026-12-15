@@ -14,9 +14,15 @@ AetherSDR is a native amateur-radio workstation for FlexRadio 6000, 8000, and Au
 
 **v26.12.3** · latest release GPL v3 Qt6 · C++20 GPG-signed commits
 
-AetherSDR v26.6.5 — 40m · 3D stacked-trace panadapter
+3D Stacked-Trace
 
-![AetherSDR's 3D stacked-trace panadapter over the 40m band, with a live waterfall below and the full control surface](https://www.aethersdr.com/assets/img/hero-3dss.jpg)
+2D Spectrum
+
+20m · 14.243 MHz USB · 3D stacked-trace panadapter
+
+![AetherSDR's 3D stacked-trace panadapter over the 20m band at 14.243 MHz USB on a FLEX-8400M, with a live waterfall below and the full control surface](https://www.aethersdr.com/assets/img/hero-3d.jpg)
+
+![AetherSDR's 2D GPU panadapter and live waterfall over the 40m band at 7.225 MHz LSB on a FLEX-8400M, with slice controls, S-meter, and TCI server status on the right](https://www.aethersdr.com/assets/img/hero-2d.jpg)
 
 3
 
@@ -30,7 +36,7 @@ Detachable panadapters
 
 GPU spectrum & waterfall
 
-6
+7
 
 Noise-reduction engines
 
@@ -52,9 +58,9 @@ Colour-coded VFO overlays, independent TX assignment, diversity/ESC beamforming 
 
 A unified RX **and** TX DSP suite — gate, EQ, compressor, de-esser, tube, AetherVoice exciter, reverb, brickwall limiter — with a preset library and per-side scope.
 
-#### Six noise-reduction engines
+#### Seven noise-reduction engines
 
-NR2 spectral, RN2 (RNNoise), NR4 (libspecbleach), DFNR (DeepFilterNet3), BNR (NVIDIA GPU AI Maxine denoiser), and MNR on macOS — pick per slice.
+NR2 spectral, RN2 (RNNoise), NR4 (libspecbleach), DFNR (DeepFilterNet3), BNR (NVIDIA GPU AI Maxine denoiser), NNR (WDSP Neural NR), and MNR on macOS — pick per slice.
 
 #### DAX virtual audio + IQ
 
@@ -103,20 +109,33 @@ The panadapter and waterfall render entirely on the GPU with a per-pixel FFT tra
 - GPU-composited slice flags and multi-GPU adapter selection
 - Native VITA-49 waterfall tiles across up to 8 panadapters
 
-![Three slices across the 20m band on a FLEX-8600 — split operation at 14.263 MHz plus a third slice at 14.300, over a live GPU waterfall](https://www.aethersdr.com/assets/img/pan-multislice.jpg)
+![Dual 3D stacked-trace panadapters running together — Slice A on 20m at 14.251 MHz USB and Slice B on 40m at 7.212 MHz USB, each with its own live waterfall](https://www.aethersdr.com/assets/img/hero-multislice.jpg)
 
 Signal chain
 
 #### A full studio between you and the air
 
-The Aetherial Audio channel strip gives every RX and TX path a complete DSP suite, with six selectable noise-reduction engines and a preset library so your sound follows you from rig to rig.
+AetherRX and AetherTX put your entire receive and transmit DSP chain into a single modular window — drag stages into order, shape audio with a live 10-band parametric EQ, and save presets that follow you from rig to rig.
 
-- Gate, EQ, compressor, de-esser, tube, AetherVoice exciter, reverb, limiter
-- Six NR engines: NR2, RN2, NR4, DFNR, NVIDIA BNR, and macOS MNR
-- Per-side scope and a shareable preset library
+- Gate, 10-band parametric EQ with live spectrum, compressor, tube, exciter, de-esser, reverb, limiter
+- Quick passband presets from 1.8 kHz to 6 kHz with E-SSB, SSB, and AM/FM markers
+- Per-side metering, live audio recorder/playback, and a shareable preset library
 - DAX virtual audio + raw I/Q for WSJT-X, fldigi, VARA, JS8Call
 
-![The Aetherial Audio channel strip: noise-reduction engine selector, gate with transfer curve, 10-band parametric EQ with live passband, compressor, and de-esser](https://www.aethersdr.com/assets/img/aetherial-strip.jpg)
+![AetherRX channel strip showing the 10-band parametric EQ with live SSB passband spectrum, E-SSB/SSB/AM-FM band markers, output meter, and reorderable DSP stage sidebar](https://www.aethersdr.com/assets/img/aetherrx-eq.jpg)
+
+Noise reduction
+
+#### Pull clean speech out of the noise floor
+
+AetherNR gathers seven spectral, neural, and hardware-accelerated denoisers into one per-slice panel — tune gain curves, noise estimators, artifact elimination, and psychoacoustic noise fill in real time.
+
+- Seven selectable engines: NR2, NR4, MNR, DFNR, RN2, NVIDIA BNR, and WDSP NNR
+- Configurable gain methods (Linear, Log, Gamma, Trained) and noise estimators (OSMS, MMSE, NSTAT)
+- Post-processing with AE artifact-elimination filter and psychoacoustic noise fill
+- Live mask sliders for reduction, naturalness, smoothing, and threshold
+
+![AetherRX AetherNR panel with seven selectable noise-reduction engines (NR2, NR4, MNR, DFNR, RN2, BNR, NNR), gain and noise-estimation controls, artifact elimination filter, and mask sliders](https://www.aethersdr.com/assets/img/aetherrx-nr.jpg)
 
 Supported hardware
 

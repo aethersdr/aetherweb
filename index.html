@@ -14,22 +14,22 @@
   <meta property="og:url" content="https://www.aethersdr.com/" />
   <meta property="og:title" content="AetherSDR — Native. Open. Yours." />
   <meta property="og:description" content="A native amateur-radio workstation for FlexRadio, built around open interfaces and the tools operators already run — WSJT-X, fldigi, JS8Call, VARA, Winlink, and more. Native on Linux, macOS, and Windows." />
-  <meta property="og:image" content="https://www.aethersdr.com/assets/img/og-image.jpg" />
+  <meta property="og:image" content="https://www.aethersdr.com/assets/img/og-image.jpg?v=2" />
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="AetherSDR's 3D stacked-trace panadapter and waterfall over the 40m band, with the full control surface." />
+  <meta property="og:image:alt" content="AetherSDR's 3D stacked-trace panadapter and waterfall over the 20m band, with the full control surface." />
 
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="AetherSDR — Native. Open. Yours." />
   <meta name="twitter:description" content="A native amateur-radio workstation for FlexRadio — open interfaces, GPU spectrum, DAX, and the data-mode tools you already run. Native on Linux, macOS, and Windows." />
-  <meta name="twitter:image" content="https://www.aethersdr.com/assets/img/og-image.jpg" />
-  <meta name="twitter:image:alt" content="AetherSDR's 3D stacked-trace panadapter and waterfall over the 40m band." />
+  <meta name="twitter:image" content="https://www.aethersdr.com/assets/img/og-image.jpg?v=2" />
+  <meta name="twitter:image:alt" content="AetherSDR's 3D stacked-trace panadapter and waterfall over the 20m band." />
 
   <link rel="icon" type="image/png" href="assets/img/logo-96.png" />
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
-  <link rel="stylesheet" href="styles.css?v=20" />
+  <link rel="stylesheet" href="styles.css?v=24" />
 </head>
 <body>
 
@@ -85,7 +85,13 @@
   <!-- ===================== HERO ===================== -->
   <section class="hero">
     <div class="wrap hero-grid">
-      <span class="eyebrow"><span class="dot"></span> Open-source · Cross-platform · Native</span>
+      <div class="cw-badge">
+        <!-- SDR: ... -.. .-. -->
+        <div class="cw-trace" aria-hidden="true">
+          <span class="dit"></span><span class="dit"></span><span class="dit"></span><span class="gap"></span><span class="dah"></span><span class="dit"></span><span class="dit"></span><span class="gap"></span><span class="dit"></span><span class="dah"></span><span class="dit"></span>
+        </div>
+        <span class="cw-label"><span class="cw-code" aria-hidden="true">SDR</span> Open-source · Cross-platform · Native</span>
+      </div>
       <h1>The native workstation for your <span class="grad-text">whole station</span></h1>
       <p class="sub">
         AetherSDR is a native amateur-radio workstation for FlexRadio 6000, 8000, and Aurora
@@ -116,10 +122,20 @@
 
       <figure class="hero-shot">
         <div class="frame-bar">
-          <span class="dots"><i></i><i></i><i></i></span>
-          <span class="title">AetherSDR v26.6.5 — 40m · 3D stacked-trace panadapter</span>
+          <div class="hero-tabs" role="tablist" aria-label="Panadapter display mode">
+            <button class="hero-tab is-active" type="button" role="tab" id="hero-tab-3d" aria-selected="true" aria-controls="hero-panel-3d" data-hero-view="3d" data-hero-title="20m · 14.243 MHz USB · 3D stacked-trace panadapter">3D Stacked-Trace</button>
+            <button class="hero-tab" type="button" role="tab" id="hero-tab-2d" aria-selected="false" aria-controls="hero-panel-2d" tabindex="-1" data-hero-view="2d" data-hero-title="40m · 7.225 MHz LSB · 2D GPU spectrum &amp; waterfall">2D Spectrum</button>
+          </div>
+          <span class="title">20m · 14.243 MHz USB · 3D stacked-trace panadapter</span>
         </div>
-        <img src="assets/img/hero-3dss.jpg" alt="AetherSDR's 3D stacked-trace panadapter over the 40m band, with a live waterfall below and the full control surface" />
+        <div class="hero-stage">
+          <div class="hero-slide is-active" id="hero-panel-3d" role="tabpanel" aria-labelledby="hero-tab-3d" data-hero-panel="3d">
+            <img width="1800" height="1016" src="assets/img/hero-3d.jpg" alt="AetherSDR's 3D stacked-trace panadapter over the 20m band at 14.243 MHz USB on a FLEX-8400M, with a live waterfall below and the full control surface" />
+          </div>
+          <div class="hero-slide" id="hero-panel-2d" role="tabpanel" aria-labelledby="hero-tab-2d" data-hero-panel="2d">
+            <img width="1800" height="1016" src="assets/img/hero-2d.jpg" alt="AetherSDR's 2D GPU panadapter and live waterfall over the 40m band at 7.225 MHz LSB on a FLEX-8400M, with slice controls, S-meter, and TCI server status on the right" />
+          </div>
+        </div>
       </figure>
     </div>
   </section>
@@ -130,7 +146,7 @@
       <div class="stat"><div class="num grad-text">3</div><div class="lbl">Native desktop platforms</div></div>
       <div class="stat"><div class="num grad-text">Up to 8</div><div class="lbl">Detachable panadapters</div></div>
       <div class="stat"><div class="num grad-text">60 fps</div><div class="lbl">GPU spectrum &amp; waterfall</div></div>
-      <div class="stat"><div class="num grad-text">6</div><div class="lbl">Noise-reduction engines</div></div>
+      <div class="stat"><div class="num grad-text">7</div><div class="lbl">Noise-reduction engines</div></div>
     </div>
   </div>
 
@@ -138,7 +154,13 @@
   <section class="block" id="features">
     <div class="wrap">
       <div class="section-head">
-        <span class="eyebrow"><span class="dot"></span> Built for the whole station</span>
+        <div class="cw-badge">
+          <!-- RX: .-. -..- -->
+          <div class="cw-trace" aria-hidden="true">
+            <span class="dit"></span><span class="dah"></span><span class="dit"></span><span class="gap"></span><span class="dah"></span><span class="dit"></span><span class="dit"></span><span class="dah"></span>
+          </div>
+          <span class="cw-label"><span class="cw-code" aria-hidden="true">RX</span> Built for the whole station</span>
+        </div>
         <h2>Everything your station needs, in one place</h2>
         <p>GPU spectrum, a full RX/TX signal chain, data-mode plumbing, spotting, and
         control surfaces — connected through open, widely used interfaces.</p>
@@ -165,8 +187,8 @@
 
         <article class="card">
           <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 12h4l2-4 3 8 2-6 2 4h5"/></svg></div>
-          <h3>Six noise-reduction engines</h3>
-          <p>NR2 spectral, RN2 (RNNoise), NR4 (libspecbleach), DFNR (DeepFilterNet3), BNR (NVIDIA GPU AI Maxine denoiser), and MNR on macOS — pick per slice.</p>
+          <h3>Seven noise-reduction engines</h3>
+          <p>NR2 spectral, RN2 (RNNoise), NR4 (libspecbleach), DFNR (DeepFilterNet3), BNR (NVIDIA GPU AI Maxine denoiser), NNR (WDSP Neural NR), and MNR on macOS — pick per slice.</p>
         </article>
 
         <article class="card">
@@ -244,7 +266,7 @@
           </ul>
         </div>
         <div class="spot-media">
-          <img src="assets/img/pan-multislice.jpg" alt="Three slices across the 20m band on a FLEX-8600 — split operation at 14.263 MHz plus a third slice at 14.300, over a live GPU waterfall" />
+          <img width="1600" height="1121" src="assets/img/hero-multislice.jpg" loading="lazy" alt="Dual 3D stacked-trace panadapters running together — Slice A on 20m at 14.251 MHz USB and Slice B on 40m at 7.212 MHz USB, each with its own live waterfall" />
         </div>
       </div>
 
@@ -252,18 +274,37 @@
         <div class="spot-text">
           <span class="tag">Signal chain</span>
           <h3>A full studio between you and the air</h3>
-          <p>The Aetherial Audio channel strip gives every RX and TX path a complete DSP
-          suite, with six selectable noise-reduction engines and a preset library so your
-          sound follows you from rig to rig.</p>
+          <p>AetherRX and AetherTX put your entire receive and transmit DSP chain into a
+          single modular window — drag stages into order, shape audio with a live
+          10-band parametric EQ, and save presets that follow you from rig to rig.</p>
           <ul>
-            <li>Gate, EQ, compressor, de-esser, tube, AetherVoice exciter, reverb, limiter</li>
-            <li>Six NR engines: NR2, RN2, NR4, DFNR, NVIDIA BNR, and macOS MNR</li>
-            <li>Per-side scope and a shareable preset library</li>
+            <li>Gate, 10-band parametric EQ with live spectrum, compressor, tube, exciter, de-esser, reverb, limiter</li>
+            <li>Quick passband presets from 1.8 kHz to 6 kHz with E-SSB, SSB, and AM/FM markers</li>
+            <li>Per-side metering, live audio recorder/playback, and a shareable preset library</li>
             <li>DAX virtual audio + raw I/Q for WSJT-X, fldigi, VARA, JS8Call</li>
           </ul>
         </div>
         <div class="spot-media">
-          <img src="assets/img/aetherial-strip.jpg" alt="The Aetherial Audio channel strip: noise-reduction engine selector, gate with transfer curve, 10-band parametric EQ with live passband, compressor, and de-esser" />
+          <img width="1436" height="956" src="assets/img/aetherrx-eq.jpg" loading="lazy" alt="AetherRX channel strip showing the 10-band parametric EQ with live SSB passband spectrum, E-SSB/SSB/AM-FM band markers, output meter, and reorderable DSP stage sidebar" />
+        </div>
+      </div>
+
+      <div class="spot">
+        <div class="spot-text">
+          <span class="tag">Noise reduction</span>
+          <h3>Pull clean speech out of the noise floor</h3>
+          <p>AetherNR gathers seven spectral, neural, and hardware-accelerated denoisers
+          into one per-slice panel — tune gain curves, noise estimators, artifact
+          elimination, and psychoacoustic noise fill in real time.</p>
+          <ul>
+            <li>Seven selectable engines: NR2, NR4, MNR, DFNR, RN2, NVIDIA BNR, and WDSP NNR</li>
+            <li>Configurable gain methods (Linear, Log, Gamma, Trained) and noise estimators (OSMS, MMSE, NSTAT)</li>
+            <li>Post-processing with AE artifact-elimination filter and psychoacoustic noise fill</li>
+            <li>Live mask sliders for reduction, naturalness, smoothing, and threshold</li>
+          </ul>
+        </div>
+        <div class="spot-media">
+          <img width="1436" height="956" src="assets/img/aetherrx-nr.jpg" loading="lazy" alt="AetherRX AetherNR panel with seven selectable noise-reduction engines (NR2, NR4, MNR, DFNR, RN2, BNR, NNR), gain and noise-estimation controls, artifact elimination filter, and mask sliders" />
         </div>
       </div>
     </div>
@@ -273,7 +314,13 @@
   <section class="block" id="hardware" style="padding-top: 30px;">
     <div class="wrap">
       <div class="section-head">
-        <span class="eyebrow"><span class="dot"></span> Supported hardware</span>
+        <div class="cw-badge">
+          <!-- RIG: .-. .. --. -->
+          <div class="cw-trace" aria-hidden="true">
+            <span class="dit"></span><span class="dah"></span><span class="dit"></span><span class="gap"></span><span class="dit"></span><span class="dit"></span><span class="gap"></span><span class="dah"></span><span class="dah"></span><span class="dit"></span>
+          </div>
+          <span class="cw-label"><span class="cw-code" aria-hidden="true">RIG</span> Supported hardware</span>
+        </div>
         <h2>Works with your FlexRadio</h2>
         <p>Any FlexRadio transceiver, plus the station-control hardware and amplifiers you already run.</p>
       </div>
@@ -310,7 +357,13 @@
   <section class="block" id="download">
     <div class="wrap">
       <div class="section-head">
-        <span class="eyebrow"><span class="dot"></span> Get AetherSDR</span>
+        <div class="cw-badge">
+          <!-- GET: --. . - -->
+          <div class="cw-trace" aria-hidden="true">
+            <span class="dah"></span><span class="dah"></span><span class="dit"></span><span class="gap"></span><span class="dit"></span><span class="gap"></span><span class="dah"></span>
+          </div>
+          <span class="cw-label"><span class="cw-code" aria-hidden="true">GET</span> Get AetherSDR</span>
+        </div>
         <h2>Native builds, released together</h2>
         <p>Every platform is built, tested in CI, and released together. Signed &amp; notarized where the OS supports it.</p>
       </div>
@@ -360,7 +413,13 @@
     <div class="wrap">
       <div class="built-wrap">
         <div class="section-head" style="margin-bottom: 8px;">
-          <span class="eyebrow"><span class="dot"></span> How AetherSDR is built</span>
+          <div class="cw-badge">
+            <!-- DEV: -.. . ...- -->
+            <div class="cw-trace" aria-hidden="true">
+              <span class="dah"></span><span class="dit"></span><span class="dit"></span><span class="gap"></span><span class="dit"></span><span class="gap"></span><span class="dit"></span><span class="dit"></span><span class="dit"></span><span class="dah"></span>
+            </div>
+            <span class="cw-label"><span class="cw-code" aria-hidden="true">DEV</span> How AetherSDR is built</span>
+          </div>
           <h2>An AI-augmented open-source project</h2>
           <p>Developed primarily through Claude Code and a mix of AI tools — with a human
           review gate on every commit. Nothing reaches <code>main</code> without it.</p>
@@ -411,7 +470,13 @@
       <!-- Teaser only — the timeline itself is far too long for the homepage. -->
       <a class="lineage-teaser" href="lineage.html">
         <div class="lineage-teaser-body">
-          <span class="eyebrow"><span class="dot"></span> Provenance</span>
+          <div class="cw-badge is-left">
+            <!-- LOG: .-.. --- --. -->
+            <div class="cw-trace" aria-hidden="true">
+              <span class="dit"></span><span class="dah"></span><span class="dit"></span><span class="dit"></span><span class="gap"></span><span class="dah"></span><span class="dah"></span><span class="dah"></span><span class="gap"></span><span class="dah"></span><span class="dah"></span><span class="dit"></span>
+            </div>
+            <span class="cw-label"><span class="cw-code" aria-hidden="true">LOG</span> Provenance</span>
+          </div>
           <h3>Twenty-three years of amateur SDR, and where AetherSDR picks up</h3>
           <p>Almost every SDR console an amateur can run today traces back to one C# codebase
             FlexRadio released under the GPL in 2003. Here's which branches forked, which went
@@ -435,7 +500,13 @@
   <section class="block" id="partners">
     <div class="wrap">
       <div class="section-head">
-        <span class="eyebrow"><span class="dot"></span> Partners &amp; friends</span>
+        <div class="cw-badge">
+          <!-- NET: -. . - -->
+          <div class="cw-trace" aria-hidden="true">
+            <span class="dah"></span><span class="dit"></span><span class="gap"></span><span class="dit"></span><span class="gap"></span><span class="dah"></span>
+          </div>
+          <span class="cw-label"><span class="cw-code" aria-hidden="true">NET</span> Partners &amp; friends</span>
+        </div>
         <h2>Projects we build alongside</h2>
         <p>Open-source tools, hardware, and communities in the AetherSDR orbit.</p>
       </div>
@@ -491,7 +562,13 @@
   <section class="block contribute" id="contribute" style="padding-top: 10px;">
     <div class="wrap">
       <div class="built-wrap" style="text-align:center;">
-        <span class="eyebrow"><span class="dot"></span> Call for contributors</span>
+        <div class="cw-badge">
+          <!-- CQ: -.-. --.- -->
+          <div class="cw-trace" aria-hidden="true">
+            <span class="dah"></span><span class="dit"></span><span class="dah"></span><span class="dit"></span><span class="gap"></span><span class="dah"></span><span class="dah"></span><span class="dit"></span><span class="dah"></span>
+          </div>
+          <span class="cw-label"><span class="cw-code" aria-hidden="true">CQ</span> Call for contributors</span>
+        </div>
         <h2 style="margin-top:16px; font-size: clamp(28px, 4vw, 40px);">Help build the client Flex operators deserve</h2>
         <p style="max-width:62ch; margin:16px auto 0; color:var(--ink-soft); font-size:17px;">
           AetherSDR is developed in the open with Claude Code and a merge gate that treats
@@ -520,7 +597,13 @@
   <section class="block" id="sponsor" style="padding-top: 10px;">
     <div class="wrap">
       <div class="cta-banner">
-        <span class="eyebrow"><span class="dot"></span> Sponsor AetherSDR</span>
+        <div class="cw-badge">
+          <!-- 73: --... ...-- -->
+          <div class="cw-trace" aria-hidden="true">
+            <span class="dah"></span><span class="dah"></span><span class="dit"></span><span class="dit"></span><span class="dit"></span><span class="gap"></span><span class="dit"></span><span class="dit"></span><span class="dit"></span><span class="dah"></span><span class="dah"></span>
+          </div>
+          <span class="cw-label"><span class="cw-code" aria-hidden="true">73</span> Sponsor AetherSDR</span>
+        </div>
         <h2 style="margin-top:16px;">Fuel the next release</h2>
         <p>AetherSDR is free, GPL, and always will be. Sponsorship through
         <a href="https://opencollective.com/aethersdr" target="_blank" rel="noopener">Open Collective</a>
@@ -607,6 +690,7 @@
     </div>
   </footer>
 
+  <script src="assets/js/hero.js?v=1" defer></script>
   <script src="assets/js/downloads.js?v=2" defer></script>
   <script src="assets/js/webmcp.js?v=1" defer></script>
 </body>
