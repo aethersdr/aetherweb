@@ -1795,7 +1795,7 @@
               </details>
             </div>
           </div>
-          <div class="rm-rel is-latest">
+          <div class="rm-rel">
             <div class="rm-rel-head">
               <span class="v">v26.12.3</span>
               <span class="rm-rel-badge"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 12l5 5 5-5M5 21h14"/></svg>Released, 13 Dec 2026</span>
@@ -1876,6 +1876,87 @@
                     <b>Shared test objects</b>
                     <p>40 widely shared app sources compile once for the tests.</p>
                     <span class="rm-ref">#7846</span>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </div>
+          <div class="rm-rel is-latest">
+            <div class="rm-rel-head">
+              <span class="v">v26.12.4</span>
+              <span class="rm-rel-badge"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 12l5 5 5-5M5 21h14"/></svg>Released, 20 Dec 2026</span>
+              <span class="rm-rel-sub">Stronger packet decoding and an ANSI-BBS terminal in AetherModem</span>
+            </div>
+            <div class="rm-cats">
+              <details open class="rm-cat rm-a-radio">
+                <summary>
+                  <span><span class="rm-cat-name">Radios</span><span class="rm-cat-n">3 entries</span></span>
+                  <svg class="rm-cat-chev" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                </summary>
+                <div class="rm-feats">
+                  <div class="rm-feat">
+                    <b>Networked Icom</b>
+                    <p>Sessions on their own thread, host names kept across address changes, and a badge for a repeater shift left on outside FM.</p>
+                    <span class="rm-ref">#7780, #7781, #7782, #7783, #8037</span>
+                  </div>
+                  <div class="rm-feat">
+                    <b>Hermes-Lite 2 microphone and meter</b>
+                    <p>The AK4951 board's microphone as a transmit source, and a receive level calibration.</p>
+                    <span class="rm-ref">#7960, #7844</span>
+                  </div>
+                  <div class="rm-feat">
+                    <b>SmartLink in the engine</b>
+                    <p>The desktop and aetherd share one path for accounts, certificates and remote sessions.</p>
+                    <span class="rm-ref">#7396</span>
+                  </div>
+                </div>
+              </details>
+              <details class="rm-cat rm-a-engine">
+                <summary>
+                  <span><span class="rm-cat-name">Data Modes &amp; Spotting</span><span class="rm-cat-n">2 entries</span></span>
+                  <svg class="rm-cat-chev" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                </summary>
+                <div class="rm-feats">
+                  <div class="rm-feat">
+                    <b>AetherModem decoding</b>
+                    <p>Multi-lane 1200 and 300 baud decoding with frame repair, and steadier connected links.</p>
+                    <span class="rm-ref">#7786, #7787, #7788</span>
+                  </div>
+                  <div class="rm-feat">
+                    <b>ANSI-BBS Terminal</b>
+                    <p>A direct-typing 80-column terminal with classic TNC commands.</p>
+                    <span class="rm-ref">#7791</span>
+                  </div>
+                </div>
+              </details>
+              <details class="rm-cat rm-a-iface">
+                <summary>
+                  <span><span class="rm-cat-name">Interface</span><span class="rm-cat-n">2 entries</span></span>
+                  <svg class="rm-cat-chev" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                </summary>
+                <div class="rm-feats">
+                  <div class="rm-feat">
+                    <b>Screen-reader and keyboard access</b>
+                    <p>Live gauge and scope values, spoken tuner, amplifier and antenna switch status, and 22 4O3A shortcuts.</p>
+                    <span class="rm-ref">#7904, #7915, #7944, #7950, #7951, #7969</span>
+                  </div>
+                  <div class="rm-feat">
+                    <b>LP-500 and LP-700 wattmeters</b>
+                    <p>Power, SWR, range and channel over USB.</p>
+                    <span class="rm-ref">#7858</span>
+                  </div>
+                </div>
+              </details>
+              <details class="rm-cat rm-a-radio">
+                <summary>
+                  <span><span class="rm-cat-name">Core &amp; Platform</span><span class="rm-cat-n">1 entry</span></span>
+                  <svg class="rm-cat-chev" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                </summary>
+                <div class="rm-feats">
+                  <div class="rm-feat">
+                    <b>GCC 16 builds</b>
+                    <p>CI, both AppImages and source builds with GNU compilers use GCC 16.</p>
+                    <span class="rm-ref">#7875</span>
                   </div>
                 </div>
               </details>

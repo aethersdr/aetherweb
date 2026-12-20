@@ -786,6 +786,7 @@ def build_note(root, slug, headline, kicker, motif, aria_hero, aria_card, force=
 
 
 RELEASES = [
+    ("release-26-12-4", "v26.12.4", "Packet, louder", "tnc"),
     ("release-26-12-3", "v26.12.3", "Advanced DSP", "sliders"),
     ("release-26-11-4", "v26.11.4", "PureSignal", "meter"),
     ("release-26-11-3", "v26.11.3", "Locations and operators", "globe"),

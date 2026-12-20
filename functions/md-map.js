@@ -3,10 +3,10 @@
 export const MD_MAP = {
   '/': { asset: '/index.md', tokens: 3451 },
   '/index.md': { asset: '/index.md', tokens: 3451 },
-  '/blog': { asset: '/blog.md', tokens: 51726 },
-  '/blog.md': { asset: '/blog.md', tokens: 51726 },
+  '/blog': { asset: '/blog.md', tokens: 52845 },
+  '/blog.md': { asset: '/blog.md', tokens: 52845 },
   '/lineage': { asset: '/lineage.md', tokens: 1994 },
   '/lineage.md': { asset: '/lineage.md', tokens: 1994 },
-  '/roadmap': { asset: '/roadmap.md', tokens: 6590 },
-  '/roadmap.md': { asset: '/roadmap.md', tokens: 6590 },
+  '/roadmap': { asset: '/roadmap.md', tokens: 6873 },
+  '/roadmap.md': { asset: '/roadmap.md', tokens: 6873 },
 };

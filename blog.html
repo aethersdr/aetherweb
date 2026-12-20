@@ -135,6 +135,24 @@
             </div>
           </a>
 
+          <a class="blog-card" href="#release-26-12-4">
+            <div class="blog-card-media">
+              <img width="640" height="560" src="assets/img/release-26-12-4-card.svg" alt="v26.12.4 release art — packet, louder, drawn as an AetherSDR spectrum panel" />
+            </div>
+            <div class="blog-card-body">
+              <span class="blog-meta">
+                <time datetime="2026-12-20">December 20, 2026</time>
+                <span class="sep" aria-hidden="true">·</span>
+                <span>5 min read</span>
+              </span>
+              <h3>v26.12.4: packets out of the noise, and a terminal you can just type in</h3>
+              <p>AetherModem decodes weaker packets and gets a direct-typing ANSI terminal, panels and meters speak to screen readers, networked Icoms get steadier, and LP-500 and LP-700 wattmeters plug straight in.</p>
+              <span class="blog-more">Read post
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m0 0-5-5m5 5-5 5"/></svg>
+              </span>
+            </div>
+          </a>
+
           <a class="blog-card" href="#release-26-12-3">
             <div class="blog-card-media">
               <img width="640" height="560" src="assets/img/release-26-12-3-card.svg" alt="v26.12.3 release art — advanced dsp, drawn as an AetherSDR spectrum panel" />
@@ -836,6 +854,63 @@
             pick an issue, and open the pull request. If you get stuck at any point,
             <a href="https://github.com/aethersdr/AetherSDR/discussions" target="_blank" rel="noopener">start a discussion</a> —
             asking early is not an imposition here, it's the tradition. 73.</p>
+        </div>
+
+        <a class="blog-back blog-back-end" href="#" data-blog-back>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m0 0 5-5m-5 5 5 5"/></svg>
+          Back to blog
+        </a>
+      </div>
+    </article>
+
+    <article class="blog-post" data-post="release-26-12-4" tabindex="-1" aria-labelledby="h-release-26-12-4" hidden>
+      <div class="wrap blog-post-wrap">
+        <a class="blog-back" href="#" data-blog-back>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m0 0 5-5m-5 5 5 5"/></svg>
+          Back to blog
+        </a>
+
+        <figure class="blog-hero">
+          <img width="1200" height="630" src="assets/img/release-26-12-4-hero.svg" alt="v26.12.4 release art — packet, louder, drawn as an AetherSDR spectrum panel" />
+        </figure>
+
+        <span class="blog-meta">
+          <time datetime="2026-12-20">December 20, 2026</time>
+          <span class="sep" aria-hidden="true">·</span>
+          <span>5 min read</span>
+        </span>
+        <h1 id="h-release-26-12-4">v26.12.4: packets out of the noise, and a terminal you can just type in</h1>
+
+        <div class="blog-body">
+          <p class="lede">One hundred and seventy-six merged changes. The ones you'll hear about first are in AetherModem, which now digs packets out of signals it used to miss, keeps a connection alive on a path that fades, and has a terminal that behaves like one.</p>
+
+          <h2>More packets from the same signal</h2>
+
+          <p>The modem used to listen to a 1200-baud signal nine ways at once. It now listens twenty-seven ways, and seventy on 300-baud HF, each tuned for a slightly different kind of damage. When none of them has the whole frame, it combines what they heard, and it can repair one or two damaged symbols. On Track 1 of the WA8LMF test recordings, the author's count went from 970 packets to 1,046. About twenty of those are real repeats the old modem hid as duplicates. Weak HF improved most: in a synthetic test with the signal no stronger than the noise, it went from 5 packets in 40 to 34.</p>
+
+          <p>Repair has a cost. A repaired packet passes its checksum, but a checksum can't prove that every byte is the one that was sent, and the packet isn't marked as repaired. Repair is always on. We think the extra packets are worth it, and you should know it's there.</p>
+
+          <h2>A terminal you can just type in</h2>
+
+          <p>The Terminal tab was a form with buttons. Now it's an 80-column screen with the old PC character set and ANSI color, so a BBS looks the way its sysop drew it. You type at a <code>cmd:</code> prompt, with history and completion, and the link settings are classic TNC commands.</p>
+
+          <p>Two choices are about your transmitter. Pasted text is never sent until you press Enter, and a long paste first tells you roughly how long it will keep you on the air. And nobody can connect to your terminal unless you type <code>CONOK ON</code>, which is off again every time you start. Underneath, retries follow the route and the measured round trip, packets get shorter when a path goes bad, and nothing keys while the channel is busy.</p>
+
+          <h2>The panels say what changed</h2>
+
+          <p>Much of this release is for operators who don't look at the screen. Gauges take keyboard focus and read their live value with units. The equalizer, the limiter ceiling and the order of the transmit stages can be set from the keyboard. A failed ATU tune, an amplifier fault, a tuner that drops off the network or an antenna change is announced when it happens, and short CW transmissions don't set off a stream of chatter. There are twenty-two new shortcuts for 4O3A's antenna switch, amplifier and tuner, unassigned until you choose the keys. We haven't yet checked the spoken output on every screen reader or against every device, so reports from the shack are worth a great deal.</p>
+
+          <h2>Icom, Hermes-Lite 2 and a wattmeter</h2>
+
+          <p>Networked Icom sessions now run on their own thread, so a busy window no longer holds up audio or control, and an unkey goes ahead of background reads. The final version was checked offline, not on a radio. One fix could save you some confusion: on an Icom, a repeater shift left on from FM also moves your transmit frequency on SSB, CW and data. A badge beside the frequency now says so, and clicking it selects simplex.</p>
+
+          <p>A Hermes-Lite 2 with the AK4951 board can transmit from the board's own microphone jack. It hasn't been keyed on hardware yet, so try it into a dummy load first. Any HL2 can now have its S-meter calibrated against a signal of known level. And if you own a TelePost LP-500 or LP-700, plug it into USB: power, SWR, range and channel get their own applet. It was tested with an LP-700 on Windows.</p>
+
+          <h2>Before you update</h2>
+
+          <p>The official downloads can't use TLS for MQTT. They used to ignore the setting and send your password in the clear; now they refuse to connect and say why. SmartLink now enforces the certificate it saved for a radio, so if that changes you'll be asked to review it. An Icom you connected by host name starts once with fresh settings. And if you build from source with GNU compilers, you need GCC 16. The prebuilt x86-64 AppImage still runs on Ubuntu 22.04.</p>
+
+          <p>176 merged changes from 11 contributors, plus AetherClaude and three Dependabot updates. Full release notes and the complete commit list: <a href="https://github.com/aethersdr/AetherSDR/releases/tag/v26.12.4">v26.12.4 on GitHub</a>.</p>
         </div>
 
         <a class="blog-back blog-back-end" href="#" data-blog-back>

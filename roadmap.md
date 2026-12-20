@@ -1180,6 +1180,64 @@ List, create, edit and delete, each edit checked against its revision.
 
 #7846
 
+v26.12.4 Released, 20 Dec 2026 Stronger packet decoding and an ANSI-BBS terminal in AetherModem
+
+Radios3 entries
+
+**Networked Icom**
+
+Sessions on their own thread, host names kept across address changes, and a badge for a repeater shift left on outside FM.
+
+#7780, #7781, #7782, #7783, #8037
+
+**Hermes-Lite 2 microphone and meter**
+
+The AK4951 board's microphone as a transmit source, and a receive level calibration.
+
+#7960, #7844
+
+**SmartLink in the engine**
+
+The desktop and aetherd share one path for accounts, certificates and remote sessions.
+
+#7396
+
+Data Modes & Spotting2 entries
+
+**AetherModem decoding**
+
+Multi-lane 1200 and 300 baud decoding with frame repair, and steadier connected links.
+
+#7786, #7787, #7788
+
+**ANSI-BBS Terminal**
+
+A direct-typing 80-column terminal with classic TNC commands.
+
+#7791
+
+Interface2 entries
+
+**Screen-reader and keyboard access**
+
+Live gauge and scope values, spoken tuner, amplifier and antenna switch status, and 22 4O3A shortcuts.
+
+#7904, #7915, #7944, #7950, #7951, #7969
+
+**LP-500 and LP-700 wattmeters**
+
+Power, SWR, range and channel over USB.
+
+#7858
+
+Core & Platform1 entry
+
+**GCC 16 builds**
+
+CI, both AppImages and source builds with GNU compilers use GCC 16.
+
+#7875
+
 Scroll sideways for earlier releases — the full history is in the changelog.
 
 Expand all deliverables
