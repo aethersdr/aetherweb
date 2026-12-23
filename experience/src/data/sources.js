@@ -148,7 +148,7 @@ export const sources = {
   'aether-changelog': s('AetherSDR CHANGELOG', 'https://github.com/aethersdr/AetherSDR/blob/main/CHANGELOG.md', 'github.com/aethersdr'),
   'aether-roadmap-md': s('AetherSDR ROADMAP.md', 'https://github.com/aethersdr/AetherSDR/blob/main/ROADMAP.md', 'github.com/aethersdr'),
   'aetherctr2': s('AetherCTR2 — signed firmware for the Lynovation CTR2-Max', 'https://github.com/aethersdr/AetherCTR2', 'github.com/aethersdr'),
-  'aetherclaude': s('AetherClaude — the project’s triage/implement/review agent', 'https://github.com/ten9876/aetherclaude', 'github.com/ten9876'),
+  'aetherclaude': s('AetherClaude — the project’s triage/implement/review agent', 'https://github.com/aethersdr/aetherclaude', 'github.com/aethersdr'),
   'gh-api-stats': s('GitHub API snapshot — merged PRs, contributors, release downloads', 'https://github.com/aethersdr/AetherSDR/pulls?q=is%3Apr+is%3Amerged', 'github.com', 'queried 2026-10-23'),
   'jjflex': s('FlexRadio community — JJFlexRadio accessible Windows client', 'https://community.flexradio.com/discussion/comment/20626771', 'community.flexradio.com', 'forum post'),
   // ---- rag chewing & studio audio

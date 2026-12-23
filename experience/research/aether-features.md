@@ -17,7 +17,7 @@ Compiled 2026-10-23 for a promotional 3D web experience aimed at contesters, DXe
 | REPO-ROADMAP | https://github.com/aethersdr/AetherSDR/blob/main/ROADMAP.md |
 | GATE | https://github.com/nigelfenton/Aether-gate (mirror: https://github.com/aethersdr/Aether-gate) |
 | CTR2REPO | https://github.com/aethersdr/AetherCTR2 |
-| CLAUDEREPO | https://github.com/ten9876/aetherclaude |
+| CLAUDEREPO | https://github.com/aethersdr/aetherclaude |
 
 **"First shipped" convention.**
 - "shipped vX" means a blog post or CHANGELOG section explicitly introduces the feature in that release.
@@ -742,7 +742,7 @@ Persona key:
 6. **PR rate.** SITE "~85/week" matches the last 4 weeks (about 88/wk). README "roughly 50 PRs a week" is lower.
 7. **Contributors.** SITE 68, LINEAGE "over 65", GitHub API 72 user contributors.
 8. **hero-3dss.jpg.** The title bar shows v26.6.5, but the 3D stacked trace shipped in v26.7.1.
-9. **AetherClaude repo URL.** README links `github.com/aethersdr/aetherclaude`, which returns **404**. The working repo is `github.com/ten9876/aetherclaude` (as the blog links).
+9. **AetherClaude repo URL.** Resolved 2026-12-23: the repo moved from `ten9876` to `github.com/aethersdr/aetherclaude`, the address the README links.
 10. **Copy Assist on Intel Mac.** It was dropped from Intel DMGs in v26.8.1, and the README confirms it is "Not in the Intel macOS build". Neural CW decoders are also not available on Intel Mac.
 12. **Release cadence.** LINEAGE says "monthly CalVer release cadence". The releases list shows weekly v26.x tags since July 2026.
 11. **macOS minimum.** Since v26.10.1 both DMGs need macOS 14.4. Older copy that says "macOS 12" (from v26.8.1) is stale.
