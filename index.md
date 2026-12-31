@@ -115,7 +115,7 @@ Meet AetherTX
 
 ### Your voice, fully charged
 
-Ten stages between your microphone and the world. Page through and watch each one work on a real voice.
+A full broadcast studio at your fingertips: ten stages between your microphone and the world. Page through and watch each one work on a real voice.
 
 **01** Tube
 
