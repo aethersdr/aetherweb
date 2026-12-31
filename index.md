@@ -111,32 +111,6 @@ The panadapter and waterfall render entirely on the GPU with a per-pixel FFT tra
 
 ![Dual 3D stacked-trace panadapters running together — Slice A on 20m at 14.251 MHz USB and Slice B on 40m at 7.212 MHz USB, each with its own live waterfall](https://www.aethersdr.com/assets/img/hero-multislice.jpg)
 
-Signal chain
-
-#### A full studio between you and the air
-
-AetherRX and AetherTX put your entire receive and transmit DSP chain into a single modular window — drag stages into order, shape audio with a live 10-band parametric EQ, and save presets that follow you from rig to rig.
-
-- Gate, 10-band parametric EQ with live spectrum, compressor, tube, exciter, de-esser, reverb, limiter
-- Quick passband presets from 1.8 kHz to 6 kHz with E-SSB, SSB, and AM/FM markers
-- Per-side metering, live audio recorder/playback, and a shareable preset library
-- DAX virtual audio + raw I/Q for WSJT-X, fldigi, VARA, JS8Call
-
-![AetherRX channel strip showing the 10-band parametric EQ with live SSB passband spectrum, E-SSB/SSB/AM-FM band markers, output meter, and reorderable DSP stage sidebar](https://www.aethersdr.com/assets/img/aetherrx-eq.jpg)
-
-Noise reduction
-
-#### Pull clean speech out of the noise floor
-
-AetherNR gathers seven spectral, neural, and hardware-accelerated denoisers into one per-slice panel — tune gain curves, noise estimators, artifact elimination, and psychoacoustic noise fill in real time.
-
-- Seven selectable engines: NR2, NR4, MNR, DFNR, RN2, NVIDIA BNR, and WDSP NNR
-- Configurable gain methods (Linear, Log, Gamma, Trained) and noise estimators (OSMS, MMSE, NSTAT)
-- Post-processing with AE artifact-elimination filter and psychoacoustic noise fill
-- Live mask sliders for reduction, naturalness, smoothing, and threshold
-
-![AetherRX AetherNR panel with seven selectable noise-reduction engines (NR2, NR4, MNR, DFNR, RN2, BNR, NNR), gain and noise-estimation controls, artifact elimination filter, and mask sliders](https://www.aethersdr.com/assets/img/aetherrx-nr.jpg)
-
 Meet AetherTX
 
 ### Your voice, fully charged
@@ -264,6 +238,19 @@ Your own audio can’t tell you if you splatter. Linearity can. Watch the signal
 ![The Linearity page with a simulated signal: a tall, clean voice signal between the filter edges, with the spill on both sides well under the ARRL limit lines.](https://www.aethersdr.com/assets/img/aethertx/linearity.webp)
 
 Simulated signal
+
+Noise reduction
+
+#### Pull clean speech out of the noise floor
+
+AetherNR gathers seven spectral, neural, and hardware-accelerated denoisers into one per-slice panel — tune gain curves, noise estimators, artifact elimination, and psychoacoustic noise fill in real time.
+
+- Seven selectable engines: NR2, NR4, MNR, DFNR, RN2, NVIDIA BNR, and WDSP NNR
+- Configurable gain methods (Linear, Log, Gamma, Trained) and noise estimators (OSMS, MMSE, NSTAT)
+- Post-processing with AE artifact-elimination filter and psychoacoustic noise fill
+- Live mask sliders for reduction, naturalness, smoothing, and threshold
+
+![AetherRX AetherNR panel with seven selectable noise-reduction engines (NR2, NR4, MNR, DFNR, RN2, BNR, NNR), gain and noise-estimation controls, artifact elimination filter, and mask sliders](https://www.aethersdr.com/assets/img/aetherrx-nr.jpg)
 
 Supported hardware
 

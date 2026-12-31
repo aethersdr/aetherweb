@@ -457,6 +457,8 @@ section.block { padding: 84px 0; }
 /* ---------- AetherTX slide show ---------- */
 /* A scroll-snap row: one card per stage, paged sideways. Works without JS;
    assets/js/aethertx.js adds the arrows, the stage names and the keys. */
+section.atx { padding: 40px 0; }
+section.atx-after { padding-top: 0; }
 .atx-bar, .atx-foot, .atx-arrow { display: none; }
 .atx.is-live .atx-bar { display: block; margin-bottom: 18px; }
 .atx-nav {
