@@ -115,125 +115,125 @@ Meet AetherTX
 
 ### Your voice, fully charged
 
-A full broadcast studio at your fingertips: ten stages between your microphone and the world. Page through and watch each one work on a real voice.
+A full broadcast studio at your fingertips. Page through the ten stages below. These are pictures of the real thing, with a recorded voice going through it.
 
 **01** Tube
 
-#### Warmth you can feel in one syllable
+#### That old tube preamp sound
 
-Lean in and the harmonics bloom. Three tube models bring the glow of a studio preamp to your shack, and **RN2**, a neural noise remover, takes out the fan and the room before anyone else hears them.
+Studios still run voices through tube preamps, because a little of the right distortion sounds good. You get three tube models to pick from here. RN2 is on the same page, and it takes your fan noise out before anything else gets a chance to make it louder.
 
-- Three tube models
-- RN2 neural noise removal
-- Dry/wet blend
+- Models A, B and C
+- RN2 noise removal
 
 ![The Tube stage with a voice playing: a dot rides the curved response, bars show the added harmonics, and the voice wave runs beside it.](https://www.aethersdr.com/assets/img/aethertx/tube.webp)
 
 **02** EQ
 
-#### Carve your voice out of the mud
+#### Fix what your mic gets wrong
 
-Grab a dot. Pull. Boom disappears, presence snaps into focus. Ten bands sit right on top of your live voice, with the edges of your TX filter drawn in, so you shape exactly what the radio sends.
+If your mic is boomy, pull down 200 Hz and watch it drop while you talk. There are ten bands over a live picture of your voice, and dashed lines show where your transmit filter cuts off.
 
-- Ten parametric bands
-- Live voice spectrum
-- TX filter edges in view
+- 10 bands
+- Live spectrum
+- TX filter marked
 
 ![The EQ stage: one band rises near 2.2 kHz over a live voice spectrum, between two dashed lines that mark the transmit filter.](https://www.aethersdr.com/assets/img/aethertx/eq.webp)
 
 **03** Multiband
 
-#### The broadcast secret, now in your shack
+#### The trick radio stations use
 
-Four compressors work your voice at once, each on its own slice. Boom gets tamed in the lows, sharp edges melt in the highs, and the middle stays gloriously yours. One **Amount** knob runs the show.
+Radio stations split the audio into bands and compress each one separately, so one boomy word doesn't drag everything else down with it. Multiband does that to your voice with four bands. Tick the box, set Amount, and you're most of the way there.
 
-- Four bands
-- One-knob control
-- Solo any band
+- 4 bands
+- Amount knob
+- Movable crossovers
+- Solo and bypass
 
 ![The Multiband stage: four cyan columns follow the voice from low to high, and gold drops from the top where a band is held back.](https://www.aethersdr.com/assets/img/aethertx/multiband.webp)
 
 **04** CFC
 
-#### Smooth as glass, from bottom to top
+#### Multiband without the seams
 
-Why stop at four bands? The Continuous Frequency Compressor works at hundreds of pitches at once, along a curve you draw yourself. The result is that dense, even, big-studio sound.
+CFC compresses every pitch by its own amount, so your voice never crosses a band edge. You draw the curve. It comes from WDSP, where it's known for a dense, even broadcast sound.
 
-- Draw your own curve
-- Built-in post-EQ
-- Powered by WDSP
+- Curve you can drag
+- Post-EQ
 
 ![The CFC stage: the voice spectrum moves under a dashed line, with the compression and post-EQ curves below it.](https://www.aethersdr.com/assets/img/aethertx/cfc.webp)
 
 **05** Compressor
 
-#### Every word, front and center
+#### For those of us who trail off
 
-Quiet words step up. Loud words fall in line. Your voice holds its ground from the first syllable to the last, and you watch every decibel ride the curve as it happens.
+Most people get quieter toward the end of a sentence and never notice. The compressor holds the loud words down so you can turn the whole voice up. The dot on the curve is you, right now.
 
-- Live gain curve
-- Voice in and out, side by side
-- Built-in limiter
+- Ratio, attack, release and knee
+- Limiter included
 
 ![The Compressor stage: the threshold slides down, the curve bends, and a dot rides it as the voice gets louder and softer.](https://www.aethersdr.com/assets/img/aethertx/compressor.webp)
 
 **06** Exciter
 
-#### Sparkle your mic never gave you
+#### Top end your mic didn't pick up
 
-A dull microphone can’t hide anymore. The Exciter builds fresh harmonics from your own voice: air on top, weight underneath. Open up the filter for wide SSB, AM or FM and let it shine.
+Boosting treble that was never recorded just gets you hiss. The Exciter makes new harmonics out of the voice you do have. It needs room to work, so open the filter up for wide SSB, AM or FM.
 
 - Body and Clarity
 - Even or odd harmonics
-- Made for wide audio
+- Tunable
 
 ![The Exciter stage: bars of the voice hang below a line, and the harmonics that are added stand on top of it.](https://www.aethersdr.com/assets/img/aethertx/exciter.webp)
 
 **07** Reverb
 
-#### Give your voice a room of its own
+#### For AM nights and long rag chews
 
-Step out of the closet and into the hall. Set the size, soften the walls, and add just enough space to make a late-night rag chew feel like a studio session.
+A close mic can sound flat. A touch of reverb puts a room around you, and in the picture you can see its walls light up as each word dies away. Turn it off before you go chasing DX.
 
-- Size, decay and damping
-- Look inside the room
-- Best on strong signals
+- Size
+- Decay
+- Damping
+- Pre-delay
 
 ![The Reverb stage: a view into a room whose walls light up one behind another as each word fades.](https://www.aethersdr.com/assets/img/aethertx/reverb.webp)
 
 **08** AetherVoice
 
-#### Punch through the noise
+#### For when they keep asking for your call
 
-This is the big one. AetherVoice hears the parts of speech that noise swallows first and lifts them, moment by moment, while packing more of your voice under the same peak. **No extra watts. No extra bandwidth.**
+Noise buries the quiet parts of speech first, and those are often the parts that tell one letter from another. AetherVoice finds them as you talk and lifts them. It raises your average power as well, while your peak power and bandwidth stay put.
 
-- Contest, DX and Rag Chew modes
-- Same peak power
-- Adapts as you speak
+- Contest
+- DX
+- Rag Chew
 
 ![The AetherVoice stage in Contest mode at 75 percent: a glowing ribbon inside the dial swells where the voice is being lifted.](https://www.aethersdr.com/assets/img/aethertx/aethervoice.webp)
 
 **09** Final Output
 
-#### Right up to the line. Never over it.
+#### Your last look before the radio
 
-The last word before the radio. A look-ahead limiter sees every peak coming and eases it under your ceiling. Set your level with your eyes: peaks, average and headroom, all live.
+Turn Trim up until your loudest peaks just reach the line. The limiter looks a moment ahead and catches any that would go over. The Quindar tones are in here too, for anyone who grew up on Apollo.
 
 - Look-ahead limiter
-- Live peak and average
-- Quindar tones, because Apollo
+- Peak and average readings
+- Test tone
+- Quindar tones
 
 ![The Final Output stage: voice peaks scroll by just under a white line marked Ceiling, above a live waveform.](https://www.aethersdr.com/assets/img/aethertx/final.webp)
 
 **10** Linearity
 
-#### Loud, but clean. Now see it.
+#### Loud, but clean
 
-Your own audio can’t tell you if you splatter. Linearity can. Watch the signal your FlexRadio really puts out, amplifier and all, against the ARRL limits. Then compare two setups side by side.
+You're the one person who can't hear your own splatter. If you run a FlexRadio, Linearity shows you the signal leaving your station with the ARRL limits drawn over it. Feed back a sample from your amp and it shows that too. Record a run, change something, record another and compare them.
 
-- Live on-air spectrum
-- Two-tone test built in
-- Compare Run A with Run B
+- Two-tone test
+- Run A and Run B
+- FlexRadio
 
 ![The Linearity page with a simulated signal: a tall, clean voice signal between the filter edges, with the spill on both sides well under the ARRL limit lines.](https://www.aethersdr.com/assets/img/aethertx/linearity.webp)
 
