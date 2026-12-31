@@ -111,11 +111,11 @@ The panadapter and waterfall render entirely on the GPU with a per-pixel FFT tra
 
 ![Dual 3D stacked-trace panadapters running together — Slice A on 20m at 14.251 MHz USB and Slice B on 40m at 7.212 MHz USB, each with its own live waterfall](https://www.aethersdr.com/assets/img/hero-multislice.jpg)
 
-Meet AetherTX
+Sound like you mean it
 
 ### Your voice, fully charged
 
-Ten stages between your microphone and the world. Page through and watch each one work on a real voice.
+AetherTX puts ten stages between your microphone and the world. Page through and watch each one work on a real voice.
 
 **01** Tube
 
