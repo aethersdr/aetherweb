@@ -142,7 +142,7 @@ If your mic is boomy, pull down 200 Hz and watch it drop while you talk. There a
 
 **03** Multiband
 
-#### Consistent tone, the way broadcasters do it
+#### Broadcast-style consistency
 
 Radio stations split the audio into bands and compress each one separately, so one boomy word doesn't drag everything else down with it. Multiband does that to your voice with four bands. Tick the box, set Amount, and you're most of the way there.
 
