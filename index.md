@@ -239,6 +239,18 @@ Your own audio can’t tell you if you splatter. Linearity can. Watch the signal
 
 Simulated signal
 
+AetherRX
+
+#### A full studio between the band and your ears
+
+AetherRX puts your entire receive audio chain into a single modular window — drag stages into order, shape audio with a live 10-band parametric EQ, and save profiles for every kind of listening.
+
+- AetherNR noise reduction, gate, EQ, compressor, tube, and exciter
+- Quick passband presets from 1.8 kHz to 6 kHz with E-SSB, SSB, and AM/FM markers
+- Live output metering, plus one-click recording and playback
+
+![AetherRX channel strip showing the 10-band parametric EQ with live SSB passband spectrum, E-SSB/SSB/AM-FM band markers, output meter, and reorderable DSP stage sidebar](https://www.aethersdr.com/assets/img/aetherrx-eq.jpg)
+
 Noise reduction
 
 #### Pull clean speech out of the noise floor
