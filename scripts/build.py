@@ -40,7 +40,7 @@ def main():
 
     # Inline JS as a real <script> before the asset pass — data-URI-ing a
     # script src would break execution in the single-file bundle.
-    for js_name in ("hero.js", "downloads.js"):
+    for js_name in ("hero.js", "aethertx.js", "downloads.js"):
         with open(os.path.join(ROOT, "assets/js", js_name), encoding="utf-8") as f:
             js = f.read()
         # Function replacement: a plain-string repl would interpret backslashes
@@ -65,7 +65,7 @@ def main():
         attr, path = match.group(1), match.group(2)
         return f'{attr}="{data_uri(path)}"'
 
-    html = re.sub(r'(src|href|content)="(assets/[^"]+)"', repl, html)
+    html = re.sub(r'(src|srcset|href|content)="(assets/[^"]+)"', repl, html)
 
     os.makedirs(os.path.join(ROOT, "dist"), exist_ok=True)
     out = os.path.join(ROOT, "dist", "index.html")

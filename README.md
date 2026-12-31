@@ -16,6 +16,7 @@ lineage.html          The 2003→now amateur-SDR timeline
 supporters.html       The supporter panadapter — everyone who has funded the project
 styles.css            All styling (design tokens at the top)
 assets/img/           Optimized screenshots, logo, and 3D-spectrum visuals
+assets/js/aethertx.js  AetherTX slide show: arrows, stage names, keys, pause
 assets/js/blog.js     Blog card-index <-> post routing
 assets/js/webmcp.js   WebMCP tools — the site's actions, exposed to agents
 assets/js/supporters.js  The supporter spectrum: live ledger, S-meter scaling, canvas
@@ -67,8 +68,8 @@ The first card carries `is-pinned` and a **Pinned** badge, holding it at the top
 of the index whatever its date. To pin a different post, move the class, the
 badge markup, and the `<!-- PINNED -->` comment to that card.
 
-Editing `styles.css`? Bump the `?v=` on the three `<link rel="stylesheet">` tags
-(`index.html`, `blog.html`, `404.html`). The file is served with `max-age=14400`,
+Editing `styles.css`? Bump the `?v=` on the `<link rel="stylesheet">` tag in every
+`*.html`. The file is served with `max-age=14400`,
 so without a new URL a browser can pair a stale stylesheet with fresh markup for
 up to four hours.
 
@@ -76,6 +77,17 @@ Cloudflare Pages serves the page extensionless at **`/blog`** and 308-redirects
 `/blog.html` to it, so `canonical` and the `og:`/`twitter:` URLs point at `/blog`.
 Internal links keep the `blog.html` form on purpose — it resolves under
 `serve.py` locally and just costs one redirect hop in production.
+
+## The AetherTX slide show
+
+`#aethertx` on the landing page is one card per AetherTX stage, paged sideways.
+It is a plain CSS scroll-snap row, so swiping, a trackpad and no-JS work by
+themselves; `assets/js/aethertx.js` adds the arrows, the stage names, the
+left/right keys and **Pause motion**. Vertical scrolling is never captured.
+
+Each stage has two files in `assets/img/aethertx/`: a looping `<stage>.webp` and
+a `<stage>-still.webp` for readers who ask for reduced motion. `/assets/` is
+cached for a year, so give a re-made clip a new name.
 
 ## The supporters page (retired)
 

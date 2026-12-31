@@ -56,7 +56,7 @@ Colour-coded VFO overlays, independent TX assignment, diversity/ESC beamforming 
 
 #### Aetherial Audio channel strip
 
-A unified RX **and** TX DSP suite — gate, EQ, compressor, de-esser, tube, AetherVoice exciter, reverb, brickwall limiter — with a preset library and per-side scope.
+A unified RX **and** TX DSP suite — gate, EQ, compressor, de-esser, tube, exciter, AetherVoice, reverb, brickwall limiter — with a preset library and per-side scope.
 
 #### Seven noise-reduction engines
 
@@ -136,6 +136,134 @@ AetherNR gathers seven spectral, neural, and hardware-accelerated denoisers into
 - Live mask sliders for reduction, naturalness, smoothing, and threshold
 
 ![AetherRX AetherNR panel with seven selectable noise-reduction engines (NR2, NR4, MNR, DFNR, RN2, BNR, NNR), gain and noise-estimation controls, artifact elimination filter, and mask sliders](https://www.aethersdr.com/assets/img/aetherrx-nr.jpg)
+
+Meet AetherTX
+
+### Your voice, fully charged
+
+Ten stages between your microphone and the world. Page through and watch each one work on a real voice.
+
+**01** Tube
+
+#### Warmth you can feel in one syllable
+
+Lean in and the harmonics bloom. Three tube models bring the glow of a studio preamp to your shack, and **RN2**, a neural noise remover, takes out the fan and the room before anyone else hears them.
+
+- Three tube models
+- RN2 neural noise removal
+- Dry/wet blend
+
+![The Tube stage with a voice playing: a dot rides the curved response, bars show the added harmonics, and the voice wave runs beside it.](https://www.aethersdr.com/assets/img/aethertx/tube.webp)
+
+**02** EQ
+
+#### Carve your voice out of the mud
+
+Grab a dot. Pull. Boom disappears, presence snaps into focus. Ten bands sit right on top of your live voice, with the edges of your TX filter drawn in, so you shape exactly what the radio sends.
+
+- Ten parametric bands
+- Live voice spectrum
+- TX filter edges in view
+
+![The EQ stage: one band rises near 2.2 kHz over a live voice spectrum, between two dashed lines that mark the transmit filter.](https://www.aethersdr.com/assets/img/aethertx/eq.webp)
+
+**03** Multiband
+
+#### The broadcast secret, now in your shack
+
+Four compressors work your voice at once, each on its own slice. Boom gets tamed in the lows, sharp edges melt in the highs, and the middle stays gloriously yours. One **Amount** knob runs the show.
+
+- Four bands
+- One-knob control
+- Solo any band
+
+![The Multiband stage: four cyan columns follow the voice from low to high, and gold drops from the top where a band is held back.](https://www.aethersdr.com/assets/img/aethertx/multiband.webp)
+
+**04** CFC
+
+#### Smooth as glass, from bottom to top
+
+Why stop at four bands? The Continuous Frequency Compressor works at hundreds of pitches at once, along a curve you draw yourself. The result is that dense, even, big-studio sound.
+
+- Draw your own curve
+- Built-in post-EQ
+- Powered by WDSP
+
+![The CFC stage: the voice spectrum moves under a dashed line, with the compression and post-EQ curves below it.](https://www.aethersdr.com/assets/img/aethertx/cfc.webp)
+
+**05** Compressor
+
+#### Every word, front and center
+
+Quiet words step up. Loud words fall in line. Your voice holds its ground from the first syllable to the last, and you watch every decibel ride the curve as it happens.
+
+- Live gain curve
+- Voice in and out, side by side
+- Built-in limiter
+
+![The Compressor stage: the threshold slides down, the curve bends, and a dot rides it as the voice gets louder and softer.](https://www.aethersdr.com/assets/img/aethertx/compressor.webp)
+
+**06** Exciter
+
+#### Sparkle your mic never gave you
+
+A dull microphone can’t hide anymore. The Exciter builds fresh harmonics from your own voice: air on top, weight underneath. Open up the filter for wide SSB, AM or FM and let it shine.
+
+- Body and Clarity
+- Even or odd harmonics
+- Made for wide audio
+
+![The Exciter stage: bars of the voice hang below a line, and the harmonics that are added stand on top of it.](https://www.aethersdr.com/assets/img/aethertx/exciter.webp)
+
+**07** Reverb
+
+#### Give your voice a room of its own
+
+Step out of the closet and into the hall. Set the size, soften the walls, and add just enough space to make a late-night rag chew feel like a studio session.
+
+- Size, decay and damping
+- Look inside the room
+- Best on strong signals
+
+![The Reverb stage: a view into a room whose walls light up one behind another as each word fades.](https://www.aethersdr.com/assets/img/aethertx/reverb.webp)
+
+**08** AetherVoice
+
+#### Punch through the noise
+
+This is the big one. AetherVoice hears the parts of speech that noise swallows first and lifts them, moment by moment, while packing more of your voice under the same peak. **No extra watts. No extra bandwidth.**
+
+- Contest, DX and Rag Chew modes
+- Same peak power
+- Adapts as you speak
+
+![The AetherVoice stage in Contest mode at 75 percent: a glowing ribbon inside the dial swells where the voice is being lifted.](https://www.aethersdr.com/assets/img/aethertx/aethervoice.webp)
+
+**09** Final Output
+
+#### Right up to the line. Never over it.
+
+The last word before the radio. A look-ahead limiter sees every peak coming and eases it under your ceiling. Set your level with your eyes: peaks, average and headroom, all live.
+
+- Look-ahead limiter
+- Live peak and average
+- Quindar tones, because Apollo
+
+![The Final Output stage: voice peaks scroll by just under a white line marked Ceiling, above a live waveform.](https://www.aethersdr.com/assets/img/aethertx/final.webp)
+
+**10** Linearity
+
+#### Loud, but clean. Now see it.
+
+Your own audio can’t tell you if you splatter. Linearity can. Watch the signal your FlexRadio really puts out, amplifier and all, against the ARRL limits. Then compare two setups side by side.
+
+- Live on-air spectrum
+- Two-tone test built in
+- Compare Run A with Run B
+
+![The Linearity page with a simulated signal: a tall, clean voice signal between the filter edges, with the spill on both sides well under the ARRL limit lines.](https://www.aethersdr.com/assets/img/aethertx/linearity.webp)
+
+Simulated signal
 
 Supported hardware
 

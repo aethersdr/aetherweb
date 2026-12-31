@@ -29,7 +29,7 @@
 
   <link rel="icon" type="image/png" href="assets/img/logo-96.png" />
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
-  <link rel="stylesheet" href="styles.css?v=24" />
+  <link rel="stylesheet" href="styles.css?v=25" />
 </head>
 <body>
 
@@ -182,7 +182,7 @@
         <article class="card">
           <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 12h2l2-5 3 12 3-16 3 12 2-3h1"/></svg></div>
           <h3>Aetherial Audio channel strip</h3>
-          <p>A unified RX <b>and</b> TX DSP suite — gate, EQ, compressor, de-esser, tube, AetherVoice exciter, reverb, brickwall limiter — with a preset library and per-side scope.</p>
+          <p>A unified RX <b>and</b> TX DSP suite — gate, EQ, compressor, de-esser, tube, exciter, AetherVoice, reverb, brickwall limiter — with a preset library and per-side scope.</p>
         </article>
 
         <article class="card">
@@ -306,6 +306,190 @@
         <div class="spot-media">
           <img width="1436" height="956" src="assets/img/aetherrx-nr.jpg" loading="lazy" alt="AetherRX AetherNR panel with seven selectable noise-reduction engines (NR2, NR4, MNR, DFNR, RN2, BNR, NNR), gain and noise-estimation controls, artifact elimination filter, and mask sliders" />
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== AETHERTX: a sideways slide show, one card per stage ===== -->
+  <section class="block atx" id="aethertx" aria-labelledby="aethertx-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="cw-badge">
+          <!-- TX: - -..- -->
+          <div class="cw-trace" aria-hidden="true">
+            <span class="dah"></span><span class="gap"></span><span class="dah"></span><span class="dit"></span><span class="dit"></span><span class="dah"></span>
+          </div>
+          <span class="cw-label"><span class="cw-code" aria-hidden="true">TX</span> Meet AetherTX</span>
+        </div>
+        <h2 id="aethertx-title">Your voice, <span class="grad-text">fully charged</span></h2>
+        <p>Ten stages between your microphone and the world. Page through and watch each one work on a real voice.</p>
+      </div>
+
+      <div class="atx-bar">
+        <div class="atx-nav" role="group" aria-label="AetherTX stages">
+          <button type="button" data-atx-go="0">Tube</button>
+          <button type="button" data-atx-go="1">EQ</button>
+          <button type="button" data-atx-go="2">Multiband</button>
+          <button type="button" data-atx-go="3">CFC</button>
+          <button type="button" data-atx-go="4">Compressor</button>
+          <button type="button" data-atx-go="5">Exciter</button>
+          <button type="button" data-atx-go="6">Reverb</button>
+          <button type="button" data-atx-go="7">AetherVoice</button>
+          <button type="button" data-atx-go="8">Final Output</button>
+          <button type="button" data-atx-go="9">Linearity</button>
+        </div>
+      </div>
+
+      <div class="atx-frame">
+        <div class="atx-track" tabindex="0" role="region" aria-roledescription="carousel" aria-label="AetherTX stages, slide show">
+          <article class="atx-card" id="aethertx-tube" role="group" aria-roledescription="slide" aria-label="Tube, 1 of 10">
+            <div class="atx-text">
+              <span class="atx-tag"><b>01</b> Tube</span>
+              <h3>Warmth you can feel in one syllable</h3>
+              <p>Lean in and the harmonics bloom. Three tube models bring the glow of a studio preamp to your shack, and <b>RN2</b>, a neural noise remover, takes out the fan and the room before anyone else hears them.</p>
+              <ul><li>Three tube models</li><li>RN2 neural noise removal</li><li>Dry/wet blend</li></ul>
+            </div>
+            <div class="atx-media">
+              <picture>
+                <source srcset="assets/img/aethertx/tube-still.webp" media="(prefers-reduced-motion: reduce)" />
+                <img width="1032" height="850" src="assets/img/aethertx/tube.webp" loading="lazy" alt="The Tube stage with a voice playing: a dot rides the curved response, bars show the added harmonics, and the voice wave runs beside it." />
+              </picture>
+            </div>
+          </article>
+          <article class="atx-card" id="aethertx-eq" role="group" aria-roledescription="slide" aria-label="EQ, 2 of 10">
+            <div class="atx-text">
+              <span class="atx-tag"><b>02</b> EQ</span>
+              <h3>Carve your voice out of the mud</h3>
+              <p>Grab a dot. Pull. Boom disappears, presence snaps into focus. Ten bands sit right on top of your live voice, with the edges of your TX filter drawn in, so you shape exactly what the radio sends.</p>
+              <ul><li>Ten parametric bands</li><li>Live voice spectrum</li><li>TX filter edges in view</li></ul>
+            </div>
+            <div class="atx-media">
+              <picture>
+                <source srcset="assets/img/aethertx/eq-still.webp" media="(prefers-reduced-motion: reduce)" />
+                <img width="1032" height="850" src="assets/img/aethertx/eq.webp" loading="lazy" alt="The EQ stage: one band rises near 2.2 kHz over a live voice spectrum, between two dashed lines that mark the transmit filter." />
+              </picture>
+            </div>
+          </article>
+          <article class="atx-card" id="aethertx-multiband" role="group" aria-roledescription="slide" aria-label="Multiband, 3 of 10">
+            <div class="atx-text">
+              <span class="atx-tag"><b>03</b> Multiband</span>
+              <h3>The broadcast secret, now in your shack</h3>
+              <p>Four compressors work your voice at once, each on its own slice. Boom gets tamed in the lows, sharp edges melt in the highs, and the middle stays gloriously yours. One <b>Amount</b> knob runs the show.</p>
+              <ul><li>Four bands</li><li>One-knob control</li><li>Solo any band</li></ul>
+            </div>
+            <div class="atx-media">
+              <picture>
+                <source srcset="assets/img/aethertx/multiband-still.webp" media="(prefers-reduced-motion: reduce)" />
+                <img width="1032" height="850" src="assets/img/aethertx/multiband.webp" loading="lazy" alt="The Multiband stage: four cyan columns follow the voice from low to high, and gold drops from the top where a band is held back." />
+              </picture>
+            </div>
+          </article>
+          <article class="atx-card" id="aethertx-cfc" role="group" aria-roledescription="slide" aria-label="CFC, 4 of 10">
+            <div class="atx-text">
+              <span class="atx-tag"><b>04</b> CFC</span>
+              <h3>Smooth as glass, from bottom to top</h3>
+              <p>Why stop at four bands? The Continuous Frequency Compressor works at hundreds of pitches at once, along a curve you draw yourself. The result is that dense, even, big-studio sound.</p>
+              <ul><li>Draw your own curve</li><li>Built-in post-EQ</li><li>Powered by WDSP</li></ul>
+            </div>
+            <div class="atx-media">
+              <picture>
+                <source srcset="assets/img/aethertx/cfc-still.webp" media="(prefers-reduced-motion: reduce)" />
+                <img width="1032" height="850" src="assets/img/aethertx/cfc.webp" loading="lazy" alt="The CFC stage: the voice spectrum moves under a dashed line, with the compression and post-EQ curves below it." />
+              </picture>
+            </div>
+          </article>
+          <article class="atx-card" id="aethertx-compressor" role="group" aria-roledescription="slide" aria-label="Compressor, 5 of 10">
+            <div class="atx-text">
+              <span class="atx-tag"><b>05</b> Compressor</span>
+              <h3>Every word, front and center</h3>
+              <p>Quiet words step up. Loud words fall in line. Your voice holds its ground from the first syllable to the last, and you watch every decibel ride the curve as it happens.</p>
+              <ul><li>Live gain curve</li><li>Voice in and out, side by side</li><li>Built-in limiter</li></ul>
+            </div>
+            <div class="atx-media">
+              <picture>
+                <source srcset="assets/img/aethertx/compressor-still.webp" media="(prefers-reduced-motion: reduce)" />
+                <img width="1032" height="850" src="assets/img/aethertx/compressor.webp" loading="lazy" alt="The Compressor stage: the threshold slides down, the curve bends, and a dot rides it as the voice gets louder and softer." />
+              </picture>
+            </div>
+          </article>
+          <article class="atx-card" id="aethertx-exciter" role="group" aria-roledescription="slide" aria-label="Exciter, 6 of 10">
+            <div class="atx-text">
+              <span class="atx-tag"><b>06</b> Exciter</span>
+              <h3>Sparkle your mic never gave you</h3>
+              <p>A dull microphone can’t hide anymore. The Exciter builds fresh harmonics from your own voice: air on top, weight underneath. Open up the filter for wide SSB, AM or FM and let it shine.</p>
+              <ul><li>Body and Clarity</li><li>Even or odd harmonics</li><li>Made for wide audio</li></ul>
+            </div>
+            <div class="atx-media">
+              <picture>
+                <source srcset="assets/img/aethertx/exciter-still.webp" media="(prefers-reduced-motion: reduce)" />
+                <img width="1032" height="850" src="assets/img/aethertx/exciter.webp" loading="lazy" alt="The Exciter stage: bars of the voice hang below a line, and the harmonics that are added stand on top of it." />
+              </picture>
+            </div>
+          </article>
+          <article class="atx-card" id="aethertx-reverb" role="group" aria-roledescription="slide" aria-label="Reverb, 7 of 10">
+            <div class="atx-text">
+              <span class="atx-tag"><b>07</b> Reverb</span>
+              <h3>Give your voice a room of its own</h3>
+              <p>Step out of the closet and into the hall. Set the size, soften the walls, and add just enough space to make a late-night rag chew feel like a studio session.</p>
+              <ul><li>Size, decay and damping</li><li>Look inside the room</li><li>Best on strong signals</li></ul>
+            </div>
+            <div class="atx-media">
+              <picture>
+                <source srcset="assets/img/aethertx/reverb-still.webp" media="(prefers-reduced-motion: reduce)" />
+                <img width="1032" height="850" src="assets/img/aethertx/reverb.webp" loading="lazy" alt="The Reverb stage: a view into a room whose walls light up one behind another as each word fades." />
+              </picture>
+            </div>
+          </article>
+          <article class="atx-card" id="aethertx-aethervoice" role="group" aria-roledescription="slide" aria-label="AetherVoice, 8 of 10">
+            <div class="atx-text">
+              <span class="atx-tag"><b>08</b> AetherVoice</span>
+              <h3>Punch through the noise</h3>
+              <p>This is the big one. AetherVoice hears the parts of speech that noise swallows first and lifts them, moment by moment, while packing more of your voice under the same peak. <b>No extra watts. No extra bandwidth.</b></p>
+              <ul><li>Contest, DX and Rag Chew modes</li><li>Same peak power</li><li>Adapts as you speak</li></ul>
+            </div>
+            <div class="atx-media">
+              <picture>
+                <source srcset="assets/img/aethertx/aethervoice-still.webp" media="(prefers-reduced-motion: reduce)" />
+                <img width="1032" height="850" src="assets/img/aethertx/aethervoice.webp" loading="lazy" alt="The AetherVoice stage in Contest mode at 75 percent: a glowing ribbon inside the dial swells where the voice is being lifted." />
+              </picture>
+            </div>
+          </article>
+          <article class="atx-card" id="aethertx-final" role="group" aria-roledescription="slide" aria-label="Final Output, 9 of 10">
+            <div class="atx-text">
+              <span class="atx-tag"><b>09</b> Final Output</span>
+              <h3>Right up to the line. Never over it.</h3>
+              <p>The last word before the radio. A look-ahead limiter sees every peak coming and eases it under your ceiling. Set your level with your eyes: peaks, average and headroom, all live.</p>
+              <ul><li>Look-ahead limiter</li><li>Live peak and average</li><li>Quindar tones, because Apollo</li></ul>
+            </div>
+            <div class="atx-media">
+              <picture>
+                <source srcset="assets/img/aethertx/final-still.webp" media="(prefers-reduced-motion: reduce)" />
+                <img width="1032" height="850" src="assets/img/aethertx/final.webp" loading="lazy" alt="The Final Output stage: voice peaks scroll by just under a white line marked Ceiling, above a live waveform." />
+              </picture>
+            </div>
+          </article>
+          <article class="atx-card" id="aethertx-linearity" role="group" aria-roledescription="slide" aria-label="Linearity, 10 of 10">
+            <div class="atx-text">
+              <span class="atx-tag"><b>10</b> Linearity</span>
+              <h3>Loud, but clean. Now see it.</h3>
+              <p>Your own audio can’t tell you if you splatter. Linearity can. Watch the signal your FlexRadio really puts out, amplifier and all, against the ARRL limits. Then compare two setups side by side.</p>
+              <ul><li>Live on-air spectrum</li><li>Two-tone test built in</li><li>Compare Run A with Run B</li></ul>
+            </div>
+            <div class="atx-media">
+              <picture>
+                <source srcset="assets/img/aethertx/linearity-still.webp" media="(prefers-reduced-motion: reduce)" />
+                <img width="1032" height="850" src="assets/img/aethertx/linearity.webp" loading="lazy" alt="The Linearity page with a simulated signal: a tall, clean voice signal between the filter edges, with the spill on both sides well under the ARRL limit lines." />
+              </picture>
+              <span class="atx-note">Simulated signal</span>
+            </div>
+          </article>
+        </div>
+        <button class="atx-arrow is-prev" type="button" data-atx-step="-1" aria-label="Previous stage"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button class="atx-arrow is-next" type="button" data-atx-step="1" aria-label="Next stage"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+      <div class="atx-foot">
+        <span class="atx-count" aria-live="polite"></span>
+        <button class="atx-motion" type="button" aria-pressed="false">Pause motion</button>
       </div>
     </div>
   </section>
@@ -691,6 +875,7 @@
   </footer>
 
   <script src="assets/js/hero.js?v=1" defer></script>
+  <script src="assets/js/aethertx.js?v=1" defer></script>
   <script src="assets/js/downloads.js?v=2" defer></script>
   <script src="assets/js/webmcp.js?v=1" defer></script>
 </body>

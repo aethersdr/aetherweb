@@ -136,7 +136,7 @@ def collapse(text):
 DROP_TAGS = {'script', 'style', 'svg', 'noscript', 'template', 'head', 'nav',
              'link', 'meta', 'title', 'form', 'input', 'select', 'iframe'}
 DROP_CLASSES = {'nav', 'nav-inner', 'foot', 'sep', 'blog-more', 'dl-reco',
-                'skip-link', 'to-top'}
+                'skip-link', 'to-top', 'atx-bar', 'atx-foot', 'atx-arrow'}
 INLINE = {'#text', 'a', 'b', 'strong', 'i', 'em', 'code', 'span', 'time',
           'small', 'sup', 'sub', 'abbr', 'mark', 's', 'u', 'kbd', 'var',
           'cite', 'q', 'img', 'br', 'label', 'output', 'data'}
